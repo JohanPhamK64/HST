@@ -8,7 +8,7 @@ $(document).ready(function(){
         fade: true,         // Use a fade effect
         cssEase: 'linear',  // CSS easing
         autoplay: true,     // Enable autoplay
-        autoplaySpeed:1000, // Time between slides in ms
+        autoplaySpeed:2000, // Time between slides in ms
         arrows: false       // Hide next/prev arrows
     });
 
@@ -54,3 +54,4 @@ And replace the iframe in the HTML with:
 <div id="map-placeholder" style="height: 200px; width: 100%;"></div>
 
 */
+
