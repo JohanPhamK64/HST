@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viện Công nghệ Khoa học Sức khỏe</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header-section">
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="https://upload.wikimedia.org/wikipedia/vi/thumb/e/ef/Logo_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_B%C3%A1ch_Khoa_H%C3%A0_N%E1%BB%99i.svg/1200px-Logo_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_B%C3%A1ch_Khoa_H%C3%A0_N%E1%BB%99i.svg.png" alt="Logo HST" class="logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Trang chủ</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink1" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Về chúng tôi
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink1">
+                                <li><a class="dropdown-item" href="#">Lịch sử</a></li>
+                                <li><a class="dropdown-item" href="#">Sứ mệnh & Tầm nhìn</a></li>
+                                <li class="dropdown-submenu">
+                                    <a class="dropdown-item dropdown-toggle" href="#">Các khoa</a>
+                                     <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="#">Kỹ thuật Hóa học</a></li>
+                                        <li><a class="dropdown-item" href="#">Công nghệ Sinh học</a></li>
+                                        <li><a class="dropdown-item" href="#">Khoa học Môi trường</a></li>
+                                     </ul>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Tuyển sinh</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Nghiên cứu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Tin tức & Sự kiện</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Liên hệ</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex align-items-center">
+                        <form class="d-flex me-3">
+                            <input class="form-control me-2" type="search" placeholder="Tìm kiếm" aria-label="Search">
+                            <button class="btn btn-outline-primary" type="submit"><i class="fas fa-search"></i></button>
+                        </form>
+                         <div class="dropdown me-3">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="fas fa-globe"></i> VI
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="index.html">VI (Tiếng Việt)</a></li>
+                                <li><a class="dropdown-item" href="index_english.html">EN (English)</a></li>
+                            </ul>
+                        </div>
+                        <a href="#" class="btn btn-primary">Đăng nhập</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero-slider">
+        <div class="slider-item">
+            <img src="https://www.hust.edu.vn/uploads/sys/quality-assurance/2019/05/20171206-about-hust-banner.459957.20938.jpg" alt="Hình ảnh slider 1" class="img-fluid">
+            <div class="slider-caption">
+                <h2>Chào mừng đến với Viện Công nghệ Khoa học Sức khỏe</h2>
+                <p>Xuất sắc trong Giáo dục và Nghiên cứu</p>
+            </div>
+        </div>
+        <div class="slider-item">
+            <img src="https://www.hust.edu.vn/uploads/sys/quality-assurance/2019/05/20171206-about-hust-banner.459957.20938.jpg" alt="Hình ảnh slider 2" class="img-fluid">
+            <div class="slider-caption">
+                <h2>Tiên phong trong Nghiên cứu Đổi mới</h2>
+                <p>Khám phá tương lai với các cơ sở vật chất hiện đại của chúng tôi.</p>
+            </div>
+        </div>
+         <div class="slider-item">
+            <img src="https://www.hust.edu.vn/uploads/sys/quality-assurance/2019/05/20171206-about-hust-banner.459957.20938.jpg" alt="Hình ảnh slider 3" class="img-fluid">
+            <div class="slider-caption">
+                <h2>Đời sống Sinh viên Sôi động & Cộng đồng</h2>
+                <p>Tham gia cộng đồng các học giả và nhà lãnh đạo.</p>
+            </div>
+        </div>
+    </section>
+
+    <main class="container my-5">
+        <section class="mb-5">
+            <h2 class="section-title">Tin tức & Thông báo</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="card h-100 news-card-main">
+                         <img src="https://via.placeholder.com/600x400/0275d8/FFFFFF?text=Tin+tức+nổi+bật" class="card-img-top" alt="Tin tức nổi bật">
+                        <div class="card-body">
+                            <h5 class="card-title">HST tổ chức Hội nghị Quốc tế về Công nghệ Sinh học</h5>
+                            <p class="card-text text-muted">25 tháng 8, 2025</p>
+                            <p class="card-text">Các nhà nghiên cứu hàng đầu từ khắp nơi trên thế giới đã tập trung để thảo luận về những tiến bộ mới nhất trong công nghệ sinh học và khoa học đời sống...</p>
+                            <a href="#" class="btn btn-outline-primary">Đọc thêm</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="list-group">
+                        <a href="#" class="list-group-item list-group-item-action">
+                            <div class="d-flex w-100 justify-content-between">
+                                <h6 class="mb-1">Thông báo tuyển sinh: Học bổng Tiến sĩ 2026</h6>
+                                <small>22 tháng 8, 2025</small>
+                            </div>
+                            <p class="mb-1">Hạn nộp hồ sơ là ngày 30 tháng 11 năm 2025. Đừng bỏ lỡ cơ hội này.</p>
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action">
+                            <div class="d-flex w-100 justify-content-between">
+                                <h6 class="mb-1">Phòng thí nghiệm Khoa học Môi trường mới khai trương</h6>
+                                <small>20 tháng 8, 2025</small>
+                            </div>
+                            <p class="mb-1">Cơ sở vật chất hiện đại mới hiện đã đi vào hoạt động cho sinh viên và nhà nghiên cứu.</p>
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action">
+                            <div class="d-flex w-100 justify-content-between">
+                                <h6 class="mb-1">Hội thảo sắp tới: Tương lai của Kỹ thuật Hóa học</h6>
+                                <small>15 tháng 8, 2025</small>
+                            </div>
+                            <p class="mb-1">Tham gia cùng chúng tôi để nghe bài nói chuyện đầy thông tin của Giáo sư Jane Doe vào ngày 5 tháng 9.</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <div class="row">
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <h3 class="section-subtitle">Tuyển sinh</h3>
+                    <div class="card info-card">
+                        <img src="https://hust.edu.vn/uploads/sys/tuyen-sinh/2025_06/20240906-cbo_0731.jpg" class="card-img-top" alt="Tuyển sinh">
+                        <div class="card-body">
+                            <ul class="list-unstyled">
+                                <li><a href="#"><i class="fas fa-graduation-cap"></i> Chương trình Đại học</a></li>
+                                <li><a href="#"><i class="fas fa-microscope"></i> Chương trình Sau đại học</a></li>
+                                <li><a href="#"><i class="fas fa-globe-asia"></i> Sinh viên Quốc tế</a></li>
+                                <li><a href="#"><i class="fas fa-dollar-sign"></i> Học bổng & Hỗ trợ tài chính</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <h3 class="section-subtitle">Các khoa của chúng tôi</h3>
+                    <div class="card info-card">
+                         <img src="https://cdn.tuoitrethudo.vn/stores/news_dataimages/2024/112024/28/09/dai-hoc-bach-khoa120241128093619.jpg?rt=20241128093623" class="card-img-top" alt="Các khoa">
+                        <div class="card-body">
+                           <ul class="list-unstyled">
+                                <li><a href="#"><i class="fas fa-flask"></i> Kỹ thuật Hóa học</a></li>
+                                <li><a href="#"><i class="fas fa-dna"></i> Công nghệ Sinh học & Thực phẩm</a></li>
+                                <li><a href="#"><i class="fas fa-seedling"></i> Khoa học Môi trường</a></li>
+                                <li><a href="#"><i class="fas fa-atom"></i> Hóa học Ứng dụng</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h3 class="section-subtitle">Liên kết nhanh</h3>
+                    <div class="card info-card">
+                        <img src="data:image/png;base64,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" class="card-img-top" alt="Liên kết nhanh">
+                        <div class="card-body">
+                           <ul class="list-unstyled">
+                                <li><a href="#"><i class="fas fa-calendar-alt"></i> Lịch học</a></li>
+                                <li><a href="#"><i class="fas fa-book-open"></i> Cổng thư viện</a></li>
+                                <li><a href="#"><i class="fas fa-users"></i> Vụ sinh viên</a></li>
+                                <li><a href="#"><i class="fas fa-envelope"></i> Danh bạ giảng viên</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5 class="footer-title">Liên hệ với chúng tôi</h5>
+                    <p><strong>Trường Hóa học và Khoa học Sự sống</strong></p>
+                    <ul class="list-unstyled footer-contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Số 1 Đại Cồ Việt, Hai Bà Trưng, Hà Nội, Việt Nam</li>
+                        <li><i class="fas fa-phone"></i> (+84) 24 3869 4242</li>
+                        <li><i class="fas fa-envelope"></i> info.HST@hust.edu.vn</li>
+                    </ul>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5 class="footer-title">Vị trí của chúng tôi</h5>
+                    <div class="map-container">
+                       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3724.640944302424!2d105.84123281539206!3d21.00702519385684!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ac76ccab6dd7%3A0x55e92a5b07a97d03!2sHanoi%20University%20of%20Science%20and%20Technology!5e0!3m2!1sen!2svn!4v1661521919869!5m2!1sen!2svn" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12 mb-4">
+                    <h5 class="footer-title">Liên kết nhanh</h5>
+                    <ul class="list-unstyled footer-links row">
+                        <li class="col-6"><a href="#">Về HST</a></li>
+                        <li class="col-6"><a href="#">Tuyển sinh</a></li>
+                        <li class="col-6"><a href="#">Các khoa</a></li>
+                        <li class="col-6"><a href="#">Giảng viên</a></li>
+                        <li class="col-6"><a href="#">Nghiên cứu</a></li>
+                        <li class="col-6"><a href="#">Tin tức</a></li>
+                        <li class="col-6"><a href="#">Chính sách bảo mật</a></li>
+                        <li class="col-6"><a href="#">Sơ đồ trang web</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 text-center border-top pt-3">
+                    <p>&copy; 2025 Công nghệ Khoa học Sức khỏe. Tất cả quyền được bảo lưu.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
